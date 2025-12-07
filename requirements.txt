@@ -1,0 +1,9 @@
+fastf1
+pandas
+numpy
+requests
+scikit-learn
+xgboost
+matplotlib
+seaborn
+scipy
